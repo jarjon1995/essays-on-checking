@@ -130,6 +130,23 @@ now ±380 kV DC — my count of what the article describes, not the operator's. 
 made the DC retrofit cheap was an unbuilt circuit's worth of position standing in the right place.
 Not the voltage, not the conductor: the free cross-arm and the corridor width.
 
+## The other three lines do not have this advantage at all
+
+Ultranet is the first finished of four big German HVDC links, and the comparison settles a question I
+had left open: the eastern corridors share nothing of this. As telepolis puts it, unlike the three
+other projects Ultranet does not run as an underground cable (*Erdkabel*). SuedLink, at roughly
+700 km and 4 GW the largest of the four, and SuedOstLink are buried, expected around 2028; A-Nord,
+the northern half of the same Corridor A, is also a cable and is due at the end of 2027.
+
+That single fact reorders the whole economics. A buried line has no conductor-count trick available:
+its "third conductor" is a trench, and a trench costs the ground it crosses, per metre, for decades.
+It also means the visible, litigable object — steel near houses — exists only here. So Ultranet's
+cheapness and Ultranet's lawsuits come from the same choice, and the plaintiffs in the Taunus are
+arguing about a technology configuration that the other three projects simply do not put above
+ground. The comparison also undercuts the "700 million euros a year" figure being read as Ultranet's
+contribution: that saving is credited to Ultranet *and* A-Nord working together, and A-Nord is one of
+the expensive buried ones.
+
 Corridor politics appear in the same way. Where the DC line has to run inside the existing right of
 way rather than beside it, a 110 kV line at Rheinau was moved sideways into the band of a line being
 dismantled, so that the *number of overhead lines within the band stays equal*. That is the actual
