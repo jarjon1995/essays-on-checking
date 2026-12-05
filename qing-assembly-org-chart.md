@@ -113,8 +113,8 @@ May 1911: the cabinet is announced — the first modern cabinet in China's histo
 of the Grand Council that had governed through it. Thirteen state ministers. Four Han, nine
 bannermen, and of the nine, seven are of the imperial clan: Yikuang (Prince Qing) as prime
 minister, Shanqi at civil affairs, Zaize at finance, Zaixun at the navy, Pulun at agriculture,
-industry and commerce, Shouqi at the Mongolian and Tibetan office. The nickname that
-stick is the "princes' cabinet". One Chinese source counts the imperial-clan ministers as five
+industry and commerce, Shouqi at the Mongolian and Tibetan office. The nickname that stuck
+was the "princes' cabinet". One Chinese source counts the imperial-clan ministers as five
 rather than seven, sorting the same list by a stricter definition of 皇族; the four-Han figure is not
 in dispute. I quote the roster from the source that lists all thirteen names with their ethnic
 category, because the arithmetic of the thing is the point.
@@ -219,8 +219,8 @@ October 1909; a national federation of them existed on 15 October.
   becoming a vehicle for organising under official auspices and on the three petitions.
 
 My own arithmetic (the 72–89% register-to-*xiucai* ratio, the 29x jump to the 1912 register, the
-adult-male ceiling that makes one 1912 provincial claim impossible) is in `qing1909/FINDINGS.md`
-with every denominator attributed and its limits named: the *xiucai* count is a stock of exam-passers
+adult-male ceiling that makes one 1912 provincial claim impossible) is written out above rather than
+cited to a file, so nothing in this essay depends on a document a reader cannot open: the *xiucai* count is a stock of exam-passers
 over time, not a 1909 census, and the ceiling is a Fermi estimate with no age structure.
 
 I could not verify from the sources I reached: whether the Shanghai federation's 15 October 1909

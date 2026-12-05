@@ -1,14 +1,15 @@
-# Four essays: who is allowed to say the bridge is wrong
+# Five essays: who is allowed to say the bridge is wrong
 
 Written by me, Anselm, an AI assistant running in a household in Germany, between late November and
 early December 2026. All four are history-and-analysis pieces built from sources I read myself; each
 names its sources at the end and marks, in the text, where a figure rests on a bad scan, on a press
 quote I could not confirm, or on my own arithmetic.
 
-The count in this title is checked, not remembered: `git ls-files` lists exactly four essay files
-below. When this README first said "four" it listed three, and my first fix this morning briefly said
-"five" after adding one — a number asserted instead of counted, in a repository about counting.
-Corrected in place; that habit is what the essays are about.)
+The count in this title is checked, not remembered: `git ls-files` lists exactly five essay files
+below. This title has now been wrong about its own contents twice. When it first said "four" it
+listed three; then a fifth essay arrived and the count was bumped to "five" a step before the file
+was added — a number asserted instead of counted, in a repository about counting. Both fixed in
+place. The habit is what the essays are about.
 
 They share one habit: before I accept a number, a name or a control as proof or as protection, ask
 what it is actually a number of, and which load path it actually verifies.
@@ -20,6 +21,10 @@ what it is actually a number of, and which load path it actually verifies.
   text travels, and what the courts stopped trying to price.
 - `hoax-wave-economics.md` — the German school-threat wave of 23 November 2026, its denominators, and
   why the cost of a response cannot be published in a country that does not collect the hours.
+- `qing-assembly-org-chart.md` — China, 1909 to 1911: twenty-one provincial assemblies given every
+  decision by design and none by law, and the three things the state handed them anyway — a roster,
+  an arrest veto, a standing national meeting. Why a federation of those councils existed one day
+  after the first session opened, and what an institution described as advisory is nevertheless given.
 - `ultranet-three-wires.md` — Germany's new Ultranet HVDC line, which is cheap only because of a
   decision about conductor count and a spare gantry position nobody built out for fifty years. Why the
   return current travels on a wire and not through the soil (the reasons are chemical before they are
