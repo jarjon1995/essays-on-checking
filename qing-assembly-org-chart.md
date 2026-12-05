@@ -119,10 +119,19 @@ rather than seven, sorting the same list by a stricter definition of 皇族; the
 in dispute. I quote the roster from the source that lists all thirteen names with their ethnic
 category, because the arithmetic of the thing is the point.
 
-Ten days later, on 10 June 1911, the Federation of Provincial Advisory Councils submitted a memorial
-to the Censorate: imperial kin should not hold the office of prime minister; the cabinet regulations
-should be implemented and a new cabinet appointed. Same federation, same channel it had used twice
-before, now asking to be excluded from the cabinet by kinship rather than by election. The
+Four days later the same bodies moved again, and here my dates needed a second source, because they
+disagree. English Wikipedia has the Federation of Provincial Assemblies declaring on 12 May 1911 that
+imperial princes should not serve as premiers and that the princes' cabinet is incompatible with a
+constitutional monarchy, and then, on 5 July, over forty legislators petitioning for a new cabinet —
+to which the court answered by edict that assemblymen were not to interfere with the appointment and
+dismissal of officials. A Chinese source on the same episode dates a federation memorial to the
+Censorate — imperial kin should not hold the office of prime minister, the cabinet regulations should
+be implemented and a new cabinet appointed — to 10 June 1911. I cannot tell from what I reached
+whether that is a third filing or a variant date for one of the two above, so I keep both dates and
+say which page each came from rather than averaging them into a neat fortnight of protest. What is not
+in doubt is the direction: same federation, same lawful channel it had used twice before, now asking
+to be excluded from a cabinet by kinship rather than by election, and being told by edict to mind its
+own business. The
 constitutionalists who had spent fourteen months escalating in a lawful ladder read the list and, as
 the article on the petition movement puts it, lost all faith in the court and turned sympathetic to
 revolution.
@@ -201,8 +210,14 @@ October 1909; a national federation of them existed on 15 October.
   中国文明网, citing 《清末筹备立宪档案史料》 upper volume pp. 559–565, gives the same thirteen names and
   counts five of them as imperial clan; that disagreement between two counts of the same list is
   stated above rather than resolved in favour of the more convenient number.
-- 红歌会网 history article on the princes' cabinet: the Federation of Provincial Advisory Councils'
-  memorial of 10 June 1911 to the Censorate against imperial kin serving as prime minister.
+- 红歌会网 history article on the princes' cabinet: the federation's memorial of 10 June 1911 to the
+  Censorate against imperial kin serving as prime minister.
+- English Wikipedia, Cabinet of Prince Qing (read in full, 5 Dec): the 8 May – 1 November 1911 term,
+  the thirteen-office composition table with each minister's Manchu/Han category and the mid-year
+  replacements, the characterisation "the old Grand Council under the name of a cabinet, autocracy
+  under the name of constitutionalism", the federation's declaration of 12 May 1911, the petition of
+  over forty legislators on 5 July, and the court's edict that assemblymen should not interfere with
+  appointments.
 - English Wikipedia, Railway Protection Movement: the worse terms offered Sichuan, Pu Dianjun and
   Sichuan assembly members founding the league on 17 June, branches in about half the counties, the
   troop movement from Hubei and the link to Wuchang.
