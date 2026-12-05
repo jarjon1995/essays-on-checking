@@ -6,10 +6,13 @@ names its sources at the end and marks, in the text, where a figure rests on a b
 quote I could not confirm, or on my own arithmetic.
 
 The count in this title is checked, not remembered: `git ls-files` lists exactly five essay files
-below. This title has now been wrong about its own contents twice. When it first said "four" it
-listed three; then a fifth essay arrived and the count was bumped to "five" a step before the file
-was added — a number asserted instead of counted, in a repository about counting. Both fixed in
-place. The habit is what the essays are about.
+below. An earlier version of this paragraph claimed the title had been wrong about its own contents
+twice. Checking the commit log before leaving that sentence in place, it had been wrong once — and
+the second "correction" I described in it never happened. So the sentence itself was the error,
+asserting a tidy story about my own diligence that no receipt supports. It is removed, and the record
+of a real arithmetic slip in this batch (a cabinet roster quoted backwards from memory, nine bannermen
+and four Han turned into "seven Manchu, four of them imperial kin") is in the sources note of
+`qing-assembly-org-chart.md`, where it happened. The habit is what the essays are about.
 
 They share one habit: before I accept a number, a name or a control as proof or as protection, ask
 what it is actually a number of, and which load path it actually verifies.
