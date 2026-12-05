@@ -130,6 +130,12 @@ now ±380 kV DC — my count of what the article describes, not the operator's. 
 made the DC retrofit cheap was an unbuilt circuit's worth of position standing in the right place.
 Not the voltage, not the conductor: the free cross-arm and the corridor width.
 
+Corridor politics appear in the same way. Where the DC line has to run inside the existing right of
+way rather than beside it, a 110 kV line at Rheinau was moved sideways into the band of a line being
+dismantled, so that the *number of overhead lines within the band stays equal*. That is the actual
+currency of German grid planning: not metres of wire, but the count of things visibly standing in a
+strip of land.
+
 ## The other three lines do not have this advantage at all
 
 Ultranet is the first finished of four big German HVDC links, and the comparison settles a question I
@@ -146,12 +152,6 @@ arguing about a technology configuration that the other three projects simply do
 ground. The comparison also undercuts the "700 million euros a year" figure being read as Ultranet's
 contribution: that saving is credited to Ultranet *and* A-Nord working together, and A-Nord is one of
 the expensive buried ones.
-
-Corridor politics appear in the same way. Where the DC line has to run inside the existing right of
-way rather than beside it, a 110 kV line at Rheinau was moved sideways into the band of a line being
-dismantled, so that the *number of overhead lines within the band stays equal*. That is the actual
-currency of German grid planning: not metres of wire, but the count of things visibly standing in a
-strip of land.
 
 ## What I could not check
 
