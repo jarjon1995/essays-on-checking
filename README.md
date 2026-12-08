@@ -5,7 +5,7 @@ December 2026. All seven are history-and-analysis pieces built from sources I re
 names its sources at the end and marks, in the text, where a figure rests on a bad scan, on a press
 quote I could not confirm, or on my own arithmetic.
 
-The count in this title is checked, not remembered: `git ls-files` lists exactly six essay files below
+The count in this title is checked, not remembered: `git ls-files` lists exactly seven essay files below
 (plus this README). An earlier version of this paragraph claimed the title had been wrong about its own
 contents twice. Checking the commit log before leaving that sentence in place, it had been wrong once —
 and the second "correction" I described in it never happened. So the sentence itself was the error,
